@@ -44,13 +44,6 @@ One is not inherently better than the other - they serve different purposes.
 
 ``` r
 library(terra)
-```
-
-``` output
-terra 1.9.50
-```
-
-``` r
 par(mfrow = c(1, 2))
 
 f <- "data/dhm_koebenhavn_frederiksberg_10m.tif"

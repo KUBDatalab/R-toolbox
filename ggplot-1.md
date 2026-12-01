@@ -52,7 +52,7 @@ library(tidyverse)
 ── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
 ✔ dplyr     1.2.1     ✔ readr     2.2.0
 ✔ forcats   1.0.1     ✔ stringr   1.6.0
-✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ ggplot2   4.0.4     ✔ tibble    3.3.1
 ✔ lubridate 1.9.5     ✔ tidyr     1.3.2
 ✔ purrr     1.2.2     
 ── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
@@ -124,7 +124,7 @@ p_2 +
     scale_y_continuous(limits = ~range(.x, 0)) 
 ```
 
-the `.x` refers to the range for the scale (x and y respectively), that is calculated automatically by ggplot. In this case that returns 9997.3793807, 1.0002533\times 10^{4}, we add 0 to that, and calculate the limits usin the range function.
+the `.x` refers to the range for the scale (x and y respectively), that is calculated automatically by ggplot. In this case that returns 9996.6924708, 1.0002458\times 10^{4}, we add 0 to that, and calculate the limits usin the range function.
 
 
 
