@@ -119,7 +119,7 @@ all the available packages in the repositories we have selected:
 ap <- available.packages()
 ```
 
-In this example we find 25309 packages.
+In this example we find 25930 packages.
 
 Rather than viewing all of them, it is better to test if the package we are 
 looking for is actually available:
@@ -160,7 +160,7 @@ ap["baguette", "Depends"]
 ```
 
 ``` output
-[1] "parsnip (>= 1.0.0), R (>= 3.6)"
+[1] "parsnip (>= 1.0.0), R (>= 4.1)"
 ```
 If `install.packages("baguette")` fails, start by making sure that you have
 a version of `parsnip` installed that meets the requirements. And also make sure

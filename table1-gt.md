@@ -133,23 +133,23 @@ tbl_summary(blood,
     add_overall(last = TRUE)
 ```
 
-<!--html_preserve--><div id="ugotpaoeuz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#ugotpaoeuz table {
+<!--html_preserve--><div id="bcdusscsun" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#bcdusscsun table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#ugotpaoeuz thead, #ugotpaoeuz tbody, #ugotpaoeuz tfoot, #ugotpaoeuz tr, #ugotpaoeuz td, #ugotpaoeuz th {
+#bcdusscsun thead, #bcdusscsun tbody, #bcdusscsun tfoot, #bcdusscsun tr, #bcdusscsun td, #bcdusscsun th {
   border-style: none;
 }
 
-#ugotpaoeuz p {
+#bcdusscsun p {
   margin: 0;
   padding: 0;
 }
 
-#ugotpaoeuz .gt_table {
+#bcdusscsun .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -175,12 +175,12 @@ tbl_summary(blood,
   border-left-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_caption {
+#bcdusscsun .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#ugotpaoeuz .gt_title {
+#bcdusscsun .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -192,7 +192,7 @@ tbl_summary(blood,
   border-bottom-width: 0;
 }
 
-#ugotpaoeuz .gt_subtitle {
+#bcdusscsun .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -204,7 +204,7 @@ tbl_summary(blood,
   border-top-width: 0;
 }
 
-#ugotpaoeuz .gt_heading {
+#bcdusscsun .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -216,13 +216,13 @@ tbl_summary(blood,
   border-right-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_bottom_border {
+#bcdusscsun .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_col_headings {
+#bcdusscsun .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -237,7 +237,7 @@ tbl_summary(blood,
   border-right-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_col_heading {
+#bcdusscsun .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -257,7 +257,7 @@ tbl_summary(blood,
   overflow-x: hidden;
 }
 
-#ugotpaoeuz .gt_column_spanner_outer {
+#bcdusscsun .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -269,15 +269,15 @@ tbl_summary(blood,
   padding-right: 4px;
 }
 
-#ugotpaoeuz .gt_column_spanner_outer:first-child {
+#bcdusscsun .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#ugotpaoeuz .gt_column_spanner_outer:last-child {
+#bcdusscsun .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#ugotpaoeuz .gt_column_spanner {
+#bcdusscsun .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -289,11 +289,11 @@ tbl_summary(blood,
   width: 100%;
 }
 
-#ugotpaoeuz .gt_spanner_row {
+#bcdusscsun .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#ugotpaoeuz .gt_group_heading {
+#bcdusscsun .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -319,7 +319,7 @@ tbl_summary(blood,
   text-align: left;
 }
 
-#ugotpaoeuz .gt_empty_group_heading {
+#bcdusscsun .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -334,15 +334,15 @@ tbl_summary(blood,
   vertical-align: middle;
 }
 
-#ugotpaoeuz .gt_from_md > :first-child {
+#bcdusscsun .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#ugotpaoeuz .gt_from_md > :last-child {
+#bcdusscsun .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#ugotpaoeuz .gt_row {
+#bcdusscsun .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -361,7 +361,7 @@ tbl_summary(blood,
   overflow-x: hidden;
 }
 
-#ugotpaoeuz .gt_stub {
+#bcdusscsun .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -374,7 +374,7 @@ tbl_summary(blood,
   padding-right: 5px;
 }
 
-#ugotpaoeuz .gt_stub_row_group {
+#bcdusscsun .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -388,15 +388,15 @@ tbl_summary(blood,
   vertical-align: top;
 }
 
-#ugotpaoeuz .gt_row_group_first td {
+#bcdusscsun .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#ugotpaoeuz .gt_row_group_first th {
+#bcdusscsun .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#ugotpaoeuz .gt_summary_row {
+#bcdusscsun .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -406,16 +406,16 @@ tbl_summary(blood,
   padding-right: 5px;
 }
 
-#ugotpaoeuz .gt_first_summary_row {
+#bcdusscsun .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_first_summary_row.thick {
+#bcdusscsun .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#ugotpaoeuz .gt_last_summary_row {
+#bcdusscsun .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -425,7 +425,7 @@ tbl_summary(blood,
   border-bottom-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_grand_summary_row {
+#bcdusscsun .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -435,7 +435,7 @@ tbl_summary(blood,
   padding-right: 5px;
 }
 
-#ugotpaoeuz .gt_first_grand_summary_row {
+#bcdusscsun .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -445,7 +445,7 @@ tbl_summary(blood,
   border-top-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_last_grand_summary_row_top {
+#bcdusscsun .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -455,11 +455,11 @@ tbl_summary(blood,
   border-bottom-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_striped {
+#bcdusscsun .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#ugotpaoeuz .gt_table_body {
+#bcdusscsun .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -468,7 +468,7 @@ tbl_summary(blood,
   border-bottom-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_footnotes {
+#bcdusscsun .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -482,7 +482,7 @@ tbl_summary(blood,
   border-right-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_footnote {
+#bcdusscsun .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -491,7 +491,7 @@ tbl_summary(blood,
   padding-right: 5px;
 }
 
-#ugotpaoeuz .gt_sourcenotes {
+#bcdusscsun .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -505,7 +505,7 @@ tbl_summary(blood,
   border-right-color: #D3D3D3;
 }
 
-#ugotpaoeuz .gt_sourcenote {
+#bcdusscsun .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -513,72 +513,72 @@ tbl_summary(blood,
   padding-right: 5px;
 }
 
-#ugotpaoeuz .gt_left {
+#bcdusscsun .gt_left {
   text-align: left;
 }
 
-#ugotpaoeuz .gt_center {
+#bcdusscsun .gt_center {
   text-align: center;
 }
 
-#ugotpaoeuz .gt_right {
+#bcdusscsun .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#ugotpaoeuz .gt_font_normal {
+#bcdusscsun .gt_font_normal {
   font-weight: normal;
 }
 
-#ugotpaoeuz .gt_font_bold {
+#bcdusscsun .gt_font_bold {
   font-weight: bold;
 }
 
-#ugotpaoeuz .gt_font_italic {
+#bcdusscsun .gt_font_italic {
   font-style: italic;
 }
 
-#ugotpaoeuz .gt_super {
+#bcdusscsun .gt_super {
   font-size: 65%;
 }
 
-#ugotpaoeuz .gt_footnote_marks {
+#bcdusscsun .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#ugotpaoeuz .gt_asterisk {
+#bcdusscsun .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#ugotpaoeuz .gt_indent_1 {
+#bcdusscsun .gt_indent_1 {
   text-indent: 5px;
 }
 
-#ugotpaoeuz .gt_indent_2 {
+#bcdusscsun .gt_indent_2 {
   text-indent: 10px;
 }
 
-#ugotpaoeuz .gt_indent_3 {
+#bcdusscsun .gt_indent_3 {
   text-indent: 15px;
 }
 
-#ugotpaoeuz .gt_indent_4 {
+#bcdusscsun .gt_indent_4 {
   text-indent: 20px;
 }
 
-#ugotpaoeuz .gt_indent_5 {
+#bcdusscsun .gt_indent_5 {
   text-indent: 25px;
 }
 
-#ugotpaoeuz .katex-display {
+#bcdusscsun .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#ugotpaoeuz div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#bcdusscsun div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -663,7 +663,7 @@ base <- blood |>
 ```
 
 ``` error
-Error in `select()`:
+Error in `select()` at dplyr/R/mutate.R:146:3:
 ! Can't select columns that don't exist.
 ✖ Column `grade` doesn't exist.
 ```
@@ -709,11 +709,10 @@ tbl
 ```
 
 ``` output
-function (src, ...) 
-{
-    UseMethod("tbl")
+function(src, ...) {
+  UseMethod("tbl")
 }
-<bytecode: 0x55835b597558>
+<bytecode: 0x648db7585658>
 <environment: namespace:dplyr>
 ```
 
